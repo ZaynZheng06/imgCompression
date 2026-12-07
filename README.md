@@ -2,6 +2,10 @@
 
 在浏览器里给照片和截图减小体积。拖入一张 JPG、PNG 或 WebP，可以按目标 KB 压缩，也可以手动调整尺寸、画质和格式。图片从读取、编码到下载都在当前设备上处理。
 
+## 在线使用
+
+打开 [imgCompression 在线工具](https://zaynzheng06.github.io/imgCompression/)，无需安装。选择或拖入图片，设置目标大小或手动调整参数，点击「开始压缩」，预览后下载结果。
+
 ## 功能
 
 - **指定大小**。例如设置 200 KB，实际结果不超过 204,800 字节才算达标。输入框右侧的箭头每次增减 10 KB，也可以直接输入数值。
@@ -17,7 +21,9 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-打开终端显示的地址，选择图片、设置参数并点击「开始压缩」。使用 `pnpm build` 生成静态文件到 `dist/`，用 `pnpm preview` 查看生产构建。
+在浏览器打开终端显示的本地地址，默认是 [localhost:5173](http://localhost:5173/)。如果端口已被占用，以终端显示的地址为准。
+
+使用 `pnpm build` 生成静态文件到 `dist/`，再运行 `pnpm preview` 查看生产构建。在线版由 GitHub Actions 构建并发布到 GitHub Pages。 [查看部署记录](https://github.com/ZaynZheng06/imgCompression/actions)
 
 ## 指定大小如何工作
 
